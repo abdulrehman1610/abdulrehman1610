@@ -74,18 +74,18 @@
     </clipPath>
 
     <pattern id="idd-dot-pattern" x="0" y="0" width="22" height="22" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.15" fill="#388bfd" fill-opacity="0.15" />
+      <circle cx="2" cy="2" r="1.15" fill="#8b949e" fill-opacity="0.14" />
     </pattern>
 
     <linearGradient id="idd-bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0d1117" />
-      <stop offset="50%" stop-color="#131922" />
+      <stop offset="50%" stop-color="#14181f" />
       <stop offset="100%" stop-color="#0d1117" />
     </linearGradient>
 
     <linearGradient id="idd-border-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#388bfd" stop-opacity="0.85" />
-      <stop offset="45%" stop-color="#388bfd" stop-opacity="0.24" />
+      <stop offset="0%" stop-color="#6e7681" stop-opacity="0.85" />
+      <stop offset="45%" stop-color="#484f58" stop-opacity="0.16" />
       <stop offset="70%" stop-color="#3fb950" stop-opacity="0.28" />
       <stop offset="100%" stop-color="#3fb950" stop-opacity="0.85" />
     </linearGradient>
@@ -100,25 +100,25 @@
 
     <linearGradient id="idd-strap-grad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#161b22" />
-      <stop offset="50%" stop-color="#1f6feb" />
+      <stop offset="50%" stop-color="#30363d" />
       <stop offset="100%" stop-color="#162d22" />
     </linearGradient>
 
     <linearGradient id="idd-foil-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#388bfd" stop-opacity="0" />
-      <stop offset="35%" stop-color="#388bfd" stop-opacity="0.12" />
+      <stop offset="0%" stop-color="#6e7681" stop-opacity="0" />
+      <stop offset="35%" stop-color="#6e7681" stop-opacity="0.12" />
       <stop offset="50%" stop-color="#f0f6fc" stop-opacity="0.24" />
       <stop offset="65%" stop-color="#3fb950" stop-opacity="0.14" />
       <stop offset="100%" stop-color="#3fb950" stop-opacity="0" />
     </linearGradient>
 
     <radialGradient id="idd-blue-glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#388bfd" stop-opacity="0.28" />
-      <stop offset="100%" stop-color="#388bfd" stop-opacity="0" />
+      <stop offset="0%" stop-color="#484f58" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#6e7681" stop-opacity="0" />
     </radialGradient>
 
     <radialGradient id="idd-crimson-glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#3fb950" stop-opacity="0.24" />
+      <stop offset="0%" stop-color="#238636" stop-opacity="0.18" />
       <stop offset="100%" stop-color="#3fb950" stop-opacity="0" />
     </radialGradient>
   </defs>
@@ -152,9 +152,9 @@
           calcMode="spline"
           keySplines="0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1" />
 
-        <path d="M 218 8 L 236 66 L 252 66 L 236 8 Z" fill="url(#idd-strap-grad)" stroke="#388bfd" stroke-opacity="0.55" stroke-width="1" />
+        <path d="M 218 8 L 236 66 L 252 66 L 236 8 Z" fill="url(#idd-strap-grad)" stroke="#6e7681" stroke-opacity="0.55" stroke-width="1" />
         <path d="M 278 8 L 260 66 L 244 66 L 260 8 Z" fill="url(#idd-strap-grad)" stroke="#3fb950" stroke-opacity="0.55" stroke-width="1" />
-        <line x1="227" y1="10" x2="242" y2="62" stroke="#58a6ff" stroke-width="1" stroke-dasharray="3 3" opacity="0.7" />
+        <line x1="227" y1="10" x2="242" y2="62" stroke="#c9d1d9" stroke-width="1" stroke-dasharray="3 3" opacity="0.7" />
         <line x1="269" y1="10" x2="254" y2="62" stroke="#56d364" stroke-width="1" stroke-dasharray="3 3" opacity="0.7" />
 
         <rect x="231" y="62" width="34" height="10" rx="3" fill="url(#idd-metal-grad)" stroke="#30363d" stroke-width="1" />
@@ -166,12 +166,12 @@
         <g clip-path="url(#idd-badge-clip)">
           <rect x="96" y="106" width="304" height="476" rx="20" fill="#161b22" />
           <rect x="96" y="106" width="304" height="40" fill="#161b22" />
-          <rect x="96" y="144" width="190" height="2.5" fill="#388bfd" />
+          <rect x="96" y="144" width="190" height="2.5" fill="#6e7681" />
           <rect x="286" y="144" width="114" height="2.5" fill="#3fb950" />
 
           <rect x="220" y="114" width="56" height="11" rx="5.5" fill="#0d1117" stroke="url(#idd-metal-grad)" stroke-width="1.2" />
 
-          <text x="114" y="136" class="idd-mono-bold" font-size="10" fill="#58a6ff" letter-spacing="0.8">SKILL SPRINT</text>
+          <text x="114" y="136" class="idd-mono-bold" font-size="10" fill="#c9d1d9" letter-spacing="0.8">SKILL SPRINT</text>
           <text x="382" y="136" text-anchor="end" class="idd-mono-bold" font-size="10" fill="#56d364">ID // AR-1610</text>
 
           <g clip-path="url(#idd-photo-clip)">
@@ -189,7 +189,7 @@
           <text x="248" y="380" text-anchor="middle" class="idd-display" font-size="20.5" fill="#f0f6fc" letter-spacing="-0.3">
             MUHAMMAD ABDUL REHMAN
           </text>
-          <text x="248" y="401" text-anchor="middle" class="idd-mono-bold" font-size="11" fill="#58a6ff" letter-spacing="0.6">
+          <text x="248" y="401" text-anchor="middle" class="idd-mono-bold" font-size="11" fill="#c9d1d9" letter-spacing="0.6">
             AI ENGINEER &amp; STRATEGIST
           </text>
 
@@ -202,44 +202,44 @@
           <text x="372" y="454" text-anchor="end" class="idd-mono-bold" font-size="10.5" fill="#f0f6fc">BS CS · Superior Univ ('28)</text>
 
           <text x="124" y="474" class="idd-mono" font-size="10" fill="#8b949e">LOCATION</text>
-          <text x="372" y="474" text-anchor="end" class="idd-mono-bold" font-size="10.5" fill="#58a6ff">Lahore / Sahiwal, PK</text>
+          <text x="372" y="474" text-anchor="end" class="idd-mono-bold" font-size="10.5" fill="#c9d1d9">Lahore / Sahiwal, PK</text>
 
           <text x="124" y="494" class="idd-mono" font-size="10" fill="#8b949e">GITHUB</text>
           <text x="372" y="494" text-anchor="end" class="idd-mono-bold" font-size="10.5" fill="#56d364">@abdulrehman1610</text>
 
           <rect x="120" y="506" width="256" height="60" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1" />
           <g>
-            <rect x="134.0" y="514" width="3" height="32" fill="#58a6ff" opacity="0.92" />
+            <rect x="134.0" y="514" width="3" height="32" fill="#c9d1d9" opacity="0.92" />
             <rect x="139.0" y="514" width="1.5" height="32" fill="#f0f6fc" opacity="0.92" />
             <rect x="142.0" y="514" width="2" height="32" fill="#f0f6fc" opacity="0.92" />
             <rect x="146.5" y="514" width="4" height="32" fill="#f0f6fc" opacity="0.92" />
             <rect x="152.0" y="514" width="1.5" height="32" fill="#f0f6fc" opacity="0.92" />
-            <rect x="155.5" y="514" width="1.5" height="32" fill="#58a6ff" opacity="0.92" />
+            <rect x="155.5" y="514" width="1.5" height="32" fill="#c9d1d9" opacity="0.92" />
             <rect x="159.5" y="514" width="3" height="32" fill="#f0f6fc" opacity="0.92" />
             <rect x="164.0" y="514" width="2" height="32" fill="#f0f6fc" opacity="0.92" />
             <rect x="168.0" y="514" width="1.5" height="32" fill="#f0f6fc" opacity="0.92" />
             <rect x="172.0" y="514" width="3.5" height="32" fill="#f0f6fc" opacity="0.92" />
-            <rect x="177.0" y="514" width="1.5" height="32" fill="#58a6ff" opacity="0.92" />
+            <rect x="177.0" y="514" width="1.5" height="32" fill="#c9d1d9" opacity="0.92" />
             <rect x="180.5" y="514" width="2" height="32" fill="#f0f6fc" opacity="0.92" />
             <rect x="184.0" y="514" width="1.5" height="32" fill="#f0f6fc" opacity="0.92" />
             <rect x="188.0" y="514" width="4" height="32" fill="#f0f6fc" opacity="0.92" />
             <rect x="193.5" y="514" width="2" height="32" fill="#f0f6fc" opacity="0.92" />
-            <rect x="197.5" y="514" width="1.5" height="32" fill="#58a6ff" opacity="0.92" />
+            <rect x="197.5" y="514" width="1.5" height="32" fill="#c9d1d9" opacity="0.92" />
             <rect x="201.0" y="514" width="2.5" height="32" fill="#f0f6fc" opacity="0.92" />
             <rect x="205.0" y="514" width="1.5" height="32" fill="#f0f6fc" opacity="0.92" />
             <rect x="209.0" y="514" width="3" height="32" fill="#f0f6fc" opacity="0.92" />
             <rect x="213.5" y="514" width="1.5" height="32" fill="#f0f6fc" opacity="0.92" />
-            <rect x="217.0" y="514" width="2" height="32" fill="#58a6ff" opacity="0.92" />
+            <rect x="217.0" y="514" width="2" height="32" fill="#c9d1d9" opacity="0.92" />
             <rect x="220.5" y="514" width="3.5" height="32" fill="#f0f6fc" opacity="0.92" />
             <rect x="226.0" y="514" width="1.5" height="32" fill="#f0f6fc" opacity="0.92" />
             <rect x="230.0" y="514" width="1.5" height="32" fill="#f0f6fc" opacity="0.92" />
             <rect x="233.0" y="514" width="3" height="32" fill="#f0f6fc" opacity="0.92" />
-            <rect x="238.0" y="514" width="2" height="32" fill="#58a6ff" opacity="0.92" />
+            <rect x="238.0" y="514" width="2" height="32" fill="#c9d1d9" opacity="0.92" />
             <rect x="241.5" y="514" width="1.5" height="32" fill="#f0f6fc" opacity="0.92" />
             <rect x="245.0" y="514" width="4" height="32" fill="#f0f6fc" opacity="0.92" />
             <rect x="250.5" y="514" width="1.5" height="32" fill="#f0f6fc" opacity="0.92" />
             <rect x="254.5" y="514" width="2" height="32" fill="#f0f6fc" opacity="0.92" />
-            <rect x="258.0" y="514" width="3" height="32" fill="#58a6ff" opacity="0.92" />
+            <rect x="258.0" y="514" width="3" height="32" fill="#c9d1d9" opacity="0.92" />
           </g>
           <text x="248" y="559" text-anchor="middle" class="idd-mono" font-size="9.5" fill="#8b949e" letter-spacing="2.2">
             AR-1610-PK-2026-RAG
@@ -259,9 +259,9 @@
 
     <!-- RIGHT SIDE: VERIFIED DATED METRICS & REPO DATA -->
     <g transform="translate(448, 38)">
-      <rect x="0" y="0" width="286" height="28" rx="14" fill="#161b22" stroke="#388bfd" stroke-opacity="0.5" stroke-width="1" />
-      <circle cx="16" cy="14" r="4" fill="#388bfd" />
-      <text x="28" y="18.5" class="idd-mono-bold" font-size="11.5" fill="#58a6ff" letter-spacing="0.8">04 // VERIFIED TELEMETRY</text>
+      <rect x="0" y="0" width="286" height="28" rx="14" fill="#161b22" stroke="#6e7681" stroke-opacity="0.5" stroke-width="1" />
+      <circle cx="16" cy="14" r="4" fill="#6e7681" />
+      <text x="28" y="18.5" class="idd-mono-bold" font-size="11.5" fill="#c9d1d9" letter-spacing="0.8">04 // VERIFIED TELEMETRY</text>
 
       <rect x="456" y="0" width="246" height="28" rx="14" fill="#12261e" stroke="#3fb950" stroke-opacity="0.5" stroke-width="1" />
       <text x="579" y="18.5" text-anchor="middle" class="idd-mono-bold" font-size="11" fill="#56d364">DATED // 2026-11-05</text>
@@ -277,11 +277,11 @@
       <g transform="translate(0, 104)">
         <g class="idd-m1">
           <rect x="0" y="0" width="342" height="114" rx="16" fill="#161b22" stroke="url(#idd-border-grad)" stroke-width="1.2" />
-          <text x="22" y="28" class="idd-mono-bold" font-size="11" fill="#58a6ff" letter-spacing="0.8">RAG SEMANTIC CACHE LATENCY</text>
+          <text x="22" y="28" class="idd-mono-bold" font-size="11" fill="#c9d1d9" letter-spacing="0.8">RAG SEMANTIC CACHE LATENCY</text>
           <text x="320" y="28" text-anchor="end" class="idd-mono" font-size="10.5" fill="#8b949e">[BENCHMARK]</text>
           <text x="22" y="68" class="idd-display" font-size="36" fill="#f0f6fc">&lt; 10 ms</text>
-          <rect x="172" y="44" width="148" height="24" rx="8" fill="#13233a" />
-          <text x="246" y="60" text-anchor="middle" class="idd-mono-bold" font-size="11" fill="#58a6ff">Redis + SQLite</text>
+          <rect x="172" y="44" width="148" height="24" rx="8" fill="#21262d" />
+          <text x="246" y="60" text-anchor="middle" class="idd-mono-bold" font-size="11" fill="#c9d1d9">Redis + SQLite</text>
           <text x="22" y="95" class="idd-body" font-size="10.8" fill="#adbac7">
             Rephrased query latency in <tspan fill="#f0f6fc">high-performance-rag-system</tspan>
           </text>
@@ -307,11 +307,11 @@
       <g transform="translate(0, 232)">
         <g class="idd-m3">
           <rect x="0" y="0" width="342" height="114" rx="16" fill="#161b22" stroke="url(#idd-border-grad)" stroke-width="1.2" />
-          <text x="22" y="28" class="idd-mono-bold" font-size="11" fill="#58a6ff" letter-spacing="0.8">PUBLIC GITHUB REPOSITORIES</text>
+          <text x="22" y="28" class="idd-mono-bold" font-size="11" fill="#c9d1d9" letter-spacing="0.8">PUBLIC GITHUB REPOSITORIES</text>
           <text x="320" y="28" text-anchor="end" class="idd-mono" font-size="10.5" fill="#8b949e">[2026-11-05]</text>
           <text x="22" y="68" class="idd-display" font-size="36" fill="#f0f6fc">25 Repos</text>
-          <rect x="190" y="44" width="130" height="24" rx="8" fill="#13233a" />
-          <text x="255" y="60" text-anchor="middle" class="idd-mono-bold" font-size="11" fill="#58a6ff">24 Original</text>
+          <rect x="190" y="44" width="130" height="24" rx="8" fill="#21262d" />
+          <text x="255" y="60" text-anchor="middle" class="idd-mono-bold" font-size="11" fill="#c9d1d9">24 Original</text>
           <text x="22" y="95" class="idd-body" font-size="11.6" fill="#adbac7">
             Active since <tspan fill="#f0f6fc">2024-11-16</tspan> across AI, RAG, Voice &amp; Web
           </text>
@@ -339,22 +339,22 @@
         <text x="22" y="26" class="idd-mono-bold" font-size="11.5" fill="#f0f6fc" letter-spacing="0.6">
           PRIMARY LANGUAGE DISTRIBUTION // 22 CODED ORIGINAL REPOS (AS OF 2026-11-05)
         </text>
-        <text x="680" y="26" text-anchor="end" class="idd-mono" font-size="11" fill="#58a6ff">api.github.com</text>
+        <text x="680" y="26" text-anchor="end" class="idd-mono" font-size="11" fill="#c9d1d9">api.github.com</text>
 
         <g transform="translate(22, 40)">
-          <rect x="0" y="0" width="295" height="14" rx="4" fill="#388bfd" />
-          <rect x="299" y="0" width="146" height="14" rx="4" fill="#79c0ff" />
+          <rect x="0" y="0" width="295" height="14" rx="4" fill="#8b949e" />
+          <rect x="299" y="0" width="146" height="14" rx="4" fill="#adbac7" />
           <rect x="449" y="0" width="116" height="14" rx="4" fill="#f78166" />
           <rect x="569" y="0" width="56" height="14" rx="4" fill="#e3b341" />
           <rect x="629" y="0" width="29" height="14" rx="4" fill="#3fb950" />
         </g>
 
         <g transform="translate(22, 72)">
-          <circle cx="6" cy="6" r="4.5" fill="#388bfd" />
-          <text x="16" y="10" class="idd-mono" font-size="11.5" fill="#f0f6fc">Python <tspan fill="#58a6ff">(10)</tspan></text>
+          <circle cx="6" cy="6" r="4.5" fill="#8b949e" />
+          <text x="16" y="10" class="idd-mono" font-size="11.5" fill="#f0f6fc">Python <tspan fill="#8b949e">(10)</tspan></text>
 
-          <circle cx="122" cy="6" r="4.5" fill="#79c0ff" />
-          <text x="132" y="10" class="idd-mono" font-size="11.5" fill="#f0f6fc">TypeScript <tspan fill="#79c0ff">(5)</tspan></text>
+          <circle cx="122" cy="6" r="4.5" fill="#adbac7" />
+          <text x="132" y="10" class="idd-mono" font-size="11.5" fill="#f0f6fc">TypeScript <tspan fill="#adbac7">(5)</tspan></text>
 
           <circle cx="262" cy="6" r="4.5" fill="#f78166" />
           <text x="272" y="10" class="idd-mono" font-size="11.5" fill="#f0f6fc">HTML/CSS <tspan fill="#f78166">(4)</tspan></text>
@@ -370,11 +370,11 @@
       <!-- Bottom Verified Timeline & Certifications Row -->
       <g transform="translate(0, 480)">
         <rect x="0" y="0" width="702" height="74" rx="16" fill="#161b22" stroke="url(#idd-border-grad)" stroke-width="1.2" />
-        <text x="22" y="28" class="idd-mono-bold" font-size="11" fill="#58a6ff">
+        <text x="22" y="28" class="idd-mono-bold" font-size="11" fill="#c9d1d9">
           ACTIVE TIMELINE //
         </text>
         <text x="152" y="28" class="idd-body" font-size="11.8" fill="#f0f6fc">
-          AI Implementation Strategist @ <tspan fill="#58a6ff" font-weight="700">Skill Sprint</tspan> (2026–Present) · BS CS @ <tspan fill="#f0f6fc" font-weight="700">Superior Univ.</tspan> ('24–'28)
+          AI Implementation Strategist @ <tspan fill="#c9d1d9" font-weight="700">Skill Sprint</tspan> (2026–Present) · BS CS @ <tspan fill="#f0f6fc" font-weight="700">Superior Univ.</tspan> ('24–'28)
         </text>
         <text x="22" y="54" class="idd-mono-bold" font-size="11" fill="#56d364">
           CERTIFICATIONS //
