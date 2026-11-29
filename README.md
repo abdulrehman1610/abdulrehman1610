@@ -1,17 +1,17 @@
 <div align="center">
-  <img src="assets/hero.svg?v=1" width="100%" alt="Muhammad Abdul Rehman — AI Engineer & AI Implementation Strategist Hero Banner" />
+  <img src="assets/hero.svg?v=2" width="100%" alt="Muhammad Abdul Rehman — AI Engineer & AI Implementation Strategist Hero Banner" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="assets/about-life.svg?v=1" width="100%" alt="Core AI Engineering Capabilities & Three-Slide Active Interests Carousel" />
+  <img src="assets/about-life.svg?v=2" width="100%" alt="Core AI Engineering Capabilities & Three-Slide Active Interests Carousel" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="assets/stack.svg?v=1" width="100%" alt="Three Tilted Elliptical Orbits & Categorized 29-Tool Engineering Stack" />
+  <img src="assets/stack.svg?v=2" width="100%" alt="Three Tilted Elliptical Orbits & Categorized 29-Tool Engineering Stack" />
 </div>
 
 <br />
@@ -30,7 +30,7 @@
 <br />
 
 <div align="center">
-  <img src="assets/id-dashboard.svg?v=1" width="100%" alt="Hanging Lanyard ID Card & Verified Dated Engineering Telemetry Dashboard" />
+  <img src="assets/id-dashboard.svg?v=2" width="100%" alt="Hanging Lanyard ID Card & Verified Dated Engineering Telemetry Dashboard" />
 </div>
 
 <br />
@@ -46,7 +46,7 @@
 <br />
 
 <div align="center">
-  <img src="assets/connect.svg?v=1" width="100%" alt="Connect with Muhammad Abdul Rehman — Portfolio, LinkedIn, GitHub, and Instagram" />
+  <img src="assets/connect.svg?v=2" width="100%" alt="Connect with Muhammad Abdul Rehman — Portfolio, LinkedIn, GitHub, and Instagram" />
 </div>
 
 <div align="center">

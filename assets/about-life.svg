@@ -72,41 +72,41 @@
     </clipPath>
 
     <pattern id="about-dot-pattern" x="0" y="0" width="22" height="22" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.15" fill="#247bff" fill-opacity="0.15" />
+      <circle cx="2" cy="2" r="1.15" fill="#388bfd" fill-opacity="0.15" />
     </pattern>
 
     <linearGradient id="about-bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#070b16" />
-      <stop offset="50%" stop-color="#0a1124" />
-      <stop offset="100%" stop-color="#070b16" />
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="50%" stop-color="#131922" />
+      <stop offset="100%" stop-color="#0d1117" />
     </linearGradient>
 
     <linearGradient id="about-border-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#247bff" stop-opacity="0.82" />
-      <stop offset="45%" stop-color="#247bff" stop-opacity="0.22" />
-      <stop offset="70%" stop-color="#ff354f" stop-opacity="0.28" />
-      <stop offset="100%" stop-color="#ff354f" stop-opacity="0.85" />
+      <stop offset="0%" stop-color="#388bfd" stop-opacity="0.82" />
+      <stop offset="45%" stop-color="#388bfd" stop-opacity="0.22" />
+      <stop offset="70%" stop-color="#3fb950" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#3fb950" stop-opacity="0.85" />
     </linearGradient>
 
     <linearGradient id="about-card-border" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#247bff" stop-opacity="0.55" />
-      <stop offset="50%" stop-color="#f4f7ff" stop-opacity="0.12" />
-      <stop offset="100%" stop-color="#ff354f" stop-opacity="0.55" />
+      <stop offset="0%" stop-color="#388bfd" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#f0f6fc" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#3fb950" stop-opacity="0.55" />
     </linearGradient>
 
     <linearGradient id="about-prog-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#247bff" />
-      <stop offset="100%" stop-color="#ff354f" />
+      <stop offset="0%" stop-color="#388bfd" />
+      <stop offset="100%" stop-color="#3fb950" />
     </linearGradient>
 
     <radialGradient id="about-blue-glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#247bff" stop-opacity="0.24" />
-      <stop offset="100%" stop-color="#247bff" stop-opacity="0" />
+      <stop offset="0%" stop-color="#388bfd" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#388bfd" stop-opacity="0" />
     </radialGradient>
 
     <radialGradient id="about-crimson-glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#ff354f" stop-opacity="0.22" />
-      <stop offset="100%" stop-color="#ff354f" stop-opacity="0" />
+      <stop offset="0%" stop-color="#3fb950" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#3fb950" stop-opacity="0" />
     </radialGradient>
   </defs>
 
@@ -121,32 +121,32 @@
     <!-- LEFT COLUMN: ENGINEERING CAPABILITIES (x=48..616)    -->
     <!-- ==================================================== -->
     <g transform="translate(48, 42)">
-      <rect x="0" y="0" width="218" height="28" rx="14" fill="#0d1730" stroke="#247bff" stroke-opacity="0.5" stroke-width="1" />
-      <circle cx="16" cy="14" r="4" fill="#247bff" />
-      <text x="28" y="18.5" class="about-mono-bold" font-size="11.5" fill="#5ea2ff" letter-spacing="1">01 // CAPABILITIES</text>
+      <rect x="0" y="0" width="218" height="28" rx="14" fill="#161b22" stroke="#388bfd" stroke-opacity="0.5" stroke-width="1" />
+      <circle cx="16" cy="14" r="4" fill="#388bfd" />
+      <text x="28" y="18.5" class="about-mono-bold" font-size="11.5" fill="#58a6ff" letter-spacing="1">01 // CAPABILITIES</text>
 
-      <text x="0" y="64" class="about-display" font-size="34" fill="#f4f7ff" letter-spacing="-0.8">
-        Production AI Architecture<tspan fill="#ff354f">.</tspan>
+      <text x="0" y="64" class="about-display" font-size="34" fill="#f0f6fc" letter-spacing="-0.8">
+        Production AI Architecture<tspan fill="#3fb950">.</tspan>
       </text>
-      <text x="2" y="88" class="about-body" font-size="14.5" fill="#94a3b8">
+      <text x="2" y="88" class="about-body" font-size="14.5" fill="#8b949e">
         Grounded retrieval, low-latency inference, and resilient multi-agent automation.
       </text>
 
       <!-- Capability Card 1 -->
       <g transform="translate(0, 108)">
         <g class="about-cap-1">
-          <rect x="0" y="0" width="568" height="102" rx="16" fill="#0b1328" stroke="url(#about-card-border)" stroke-width="1.1" />
-          <rect x="0" y="18" width="4" height="66" rx="2" fill="#247bff" />
-          <rect x="20" y="20" width="46" height="46" rx="12" fill="#102044" stroke="#247bff" stroke-opacity="0.5" stroke-width="1" />
-          <path d="M43 31l-11 5.5 11 5.5 11-5.5-11-5.5zm-11 11l11 5.5 11-5.5m-22 5.5l11 5.5 11-5.5" fill="none" stroke="#5ea2ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-          <text x="82" y="36" class="about-display" font-size="19" fill="#f4f7ff">Hybrid RAG &amp; Semantic Caching</text>
-          <rect x="442" y="18" width="110" height="24" rx="12" fill="#12244d" />
-          <text x="497" y="34" text-anchor="middle" class="about-mono-bold" font-size="11" fill="#5ea2ff">&lt;10ms CACHE</text>
-          <text x="82" y="60" class="about-body" font-size="13.0" fill="#b4c2dc">
-            Parallel <tspan fill="#f4f7ff">FAISS + BM25</tspan> retrieval with <tspan fill="#f4f7ff">CrossEncoder</tspan> re-ranking, <tspan fill="#f4f7ff">RAGAS</tspan>
+          <rect x="0" y="0" width="568" height="102" rx="16" fill="#161b22" stroke="url(#about-card-border)" stroke-width="1.1" />
+          <rect x="0" y="18" width="4" height="66" rx="2" fill="#388bfd" />
+          <rect x="20" y="20" width="46" height="46" rx="12" fill="#13233a" stroke="#388bfd" stroke-opacity="0.5" stroke-width="1" />
+          <path d="M43 31l-11 5.5 11 5.5 11-5.5-11-5.5zm-11 11l11 5.5 11-5.5m-22 5.5l11 5.5 11-5.5" fill="none" stroke="#58a6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          <text x="82" y="36" class="about-display" font-size="19" fill="#f0f6fc">Hybrid RAG &amp; Semantic Caching</text>
+          <rect x="442" y="18" width="110" height="24" rx="12" fill="#13233a" />
+          <text x="497" y="34" text-anchor="middle" class="about-mono-bold" font-size="11" fill="#58a6ff">&lt;10ms CACHE</text>
+          <text x="82" y="60" class="about-body" font-size="13.0" fill="#adbac7">
+            Parallel <tspan fill="#f0f6fc">FAISS + BM25</tspan> retrieval with <tspan fill="#f0f6fc">CrossEncoder</tspan> re-ranking, <tspan fill="#f0f6fc">RAGAS</tspan>
           </text>
-          <text x="82" y="80" class="about-body" font-size="13.0" fill="#b4c2dc">
-            evaluation, and dual-adapter <tspan fill="#5ea2ff">Redis / SQLite</tspan> semantic caching.
+          <text x="82" y="80" class="about-body" font-size="13.0" fill="#adbac7">
+            evaluation, and dual-adapter <tspan fill="#58a6ff">Redis / SQLite</tspan> semantic caching.
           </text>
         </g>
       </g>
@@ -154,17 +154,17 @@
       <!-- Capability Card 2 -->
       <g transform="translate(0, 222)">
         <g class="about-cap-2">
-          <rect x="0" y="0" width="568" height="102" rx="16" fill="#0b1328" stroke="url(#about-card-border)" stroke-width="1.1" />
-          <rect x="0" y="18" width="4" height="66" rx="2" fill="#ff354f" />
-          <rect x="20" y="20" width="46" height="46" rx="12" fill="#261024" stroke="#ff354f" stroke-opacity="0.5" stroke-width="1" />
-          <path d="M43 32v22M36 37v12M50 37v12M30 41v4M56 41v4" fill="none" stroke="#ff6b7f" stroke-width="2.2" stroke-linecap="round" />
-          <text x="82" y="36" class="about-display" font-size="19" fill="#f4f7ff">LLM Apps, Guardrails &amp; Voice Agents</text>
-          <rect x="442" y="18" width="110" height="24" rx="12" fill="#2b1224" />
-          <text x="497" y="34" text-anchor="middle" class="about-mono-bold" font-size="11" fill="#ff6b7f">15 LIVE TOOLS</text>
-          <text x="82" y="60" class="about-body" font-size="13.0" fill="#b4c2dc">
-            Full-stack apps integrating <tspan fill="#f4f7ff">OpenAI, Gemini &amp; Groq</tspan> with <tspan fill="#f4f7ff">LiveKit</tspan> voice
+          <rect x="0" y="0" width="568" height="102" rx="16" fill="#161b22" stroke="url(#about-card-border)" stroke-width="1.1" />
+          <rect x="0" y="18" width="4" height="66" rx="2" fill="#3fb950" />
+          <rect x="20" y="20" width="46" height="46" rx="12" fill="#12261e" stroke="#3fb950" stroke-opacity="0.5" stroke-width="1" />
+          <path d="M43 32v22M36 37v12M50 37v12M30 41v4M56 41v4" fill="none" stroke="#56d364" stroke-width="2.2" stroke-linecap="round" />
+          <text x="82" y="36" class="about-display" font-size="19" fill="#f0f6fc">LLM Apps, Guardrails &amp; Voice Agents</text>
+          <rect x="442" y="18" width="110" height="24" rx="12" fill="#12261e" />
+          <text x="497" y="34" text-anchor="middle" class="about-mono-bold" font-size="11" fill="#56d364">15 LIVE TOOLS</text>
+          <text x="82" y="60" class="about-body" font-size="13.0" fill="#adbac7">
+            Full-stack apps integrating <tspan fill="#f0f6fc">OpenAI, Gemini &amp; Groq</tspan> with <tspan fill="#f0f6fc">LiveKit</tspan> voice
           </text>
-          <text x="82" y="80" class="about-body" font-size="13.0" fill="#b4c2dc">
+          <text x="82" y="80" class="about-body" font-size="13.0" fill="#adbac7">
             streaming, prompt-injection guardrails, and ATS diagnostic engines.
           </text>
         </g>
@@ -173,21 +173,21 @@
       <!-- Capability Card 3 -->
       <g transform="translate(0, 336)">
         <g class="about-cap-3">
-          <rect x="0" y="0" width="568" height="102" rx="16" fill="#0b1328" stroke="url(#about-card-border)" stroke-width="1.1" />
-          <rect x="0" y="18" width="4" height="66" rx="2" fill="#247bff" />
-          <rect x="20" y="20" width="46" height="46" rx="12" fill="#102044" stroke="#247bff" stroke-opacity="0.5" stroke-width="1" />
-          <circle cx="35" cy="36" r="4" fill="none" stroke="#5ea2ff" stroke-width="2" />
-          <circle cx="51" cy="36" r="4" fill="none" stroke="#ff6b7f" stroke-width="2" />
-          <circle cx="43" cy="51" r="4" fill="none" stroke="#5ea2ff" stroke-width="2" />
-          <path d="M39 36h8M37 39.5l4 8M49 39.5l-4 8" fill="none" stroke="#5ea2ff" stroke-width="1.8" />
-          <text x="82" y="36" class="about-display" font-size="19" fill="#f4f7ff">End-to-End Workflow &amp; OS Automation</text>
-          <rect x="442" y="18" width="110" height="24" rx="12" fill="#12244d" />
-          <text x="497" y="34" text-anchor="middle" class="about-mono-bold" font-size="11" fill="#5ea2ff">ASYNC + N8N</text>
-          <text x="82" y="60" class="about-body" font-size="13.0" fill="#b4c2dc">
-            Self-hosted <tspan fill="#f4f7ff">n8n</tspan> pipelines, <tspan fill="#f4f7ff">FastAPI</tspan> microservices, webhook orchestration
+          <rect x="0" y="0" width="568" height="102" rx="16" fill="#161b22" stroke="url(#about-card-border)" stroke-width="1.1" />
+          <rect x="0" y="18" width="4" height="66" rx="2" fill="#388bfd" />
+          <rect x="20" y="20" width="46" height="46" rx="12" fill="#13233a" stroke="#388bfd" stroke-opacity="0.5" stroke-width="1" />
+          <circle cx="35" cy="36" r="4" fill="none" stroke="#58a6ff" stroke-width="2" />
+          <circle cx="51" cy="36" r="4" fill="none" stroke="#56d364" stroke-width="2" />
+          <circle cx="43" cy="51" r="4" fill="none" stroke="#58a6ff" stroke-width="2" />
+          <path d="M39 36h8M37 39.5l4 8M49 39.5l-4 8" fill="none" stroke="#58a6ff" stroke-width="1.8" />
+          <text x="82" y="36" class="about-display" font-size="19" fill="#f0f6fc">End-to-End Workflow &amp; OS Automation</text>
+          <rect x="442" y="18" width="110" height="24" rx="12" fill="#13233a" />
+          <text x="497" y="34" text-anchor="middle" class="about-mono-bold" font-size="11" fill="#58a6ff">ASYNC + N8N</text>
+          <text x="82" y="60" class="about-body" font-size="13.0" fill="#adbac7">
+            Self-hosted <tspan fill="#f0f6fc">n8n</tspan> pipelines, <tspan fill="#f0f6fc">FastAPI</tspan> microservices, webhook orchestration
           </text>
-          <text x="82" y="80" class="about-body" font-size="13.0" fill="#b4c2dc">
-            across <tspan fill="#5ea2ff">Airtable &amp; Slack API</tspan>, and hands-free <tspan fill="#f4f7ff">PyAutoGUI</tspan> execution.
+          <text x="82" y="80" class="about-body" font-size="13.0" fill="#adbac7">
+            across <tspan fill="#58a6ff">Airtable &amp; Slack API</tspan>, and hands-free <tspan fill="#f0f6fc">PyAutoGUI</tspan> execution.
           </text>
         </g>
       </g>
@@ -201,20 +201,20 @@
     <!-- ==================================================== -->
     <g transform="translate(652, 42)">
       <g class="about-carousel-enter">
-        <rect x="0" y="0" width="256" height="28" rx="14" fill="#1a0d22" stroke="#ff354f" stroke-opacity="0.5" stroke-width="1" />
-        <circle cx="16" cy="14" r="4" fill="#ff354f" />
-        <text x="28" y="18.5" class="about-mono-bold" font-size="11.5" fill="#ff6b7f" letter-spacing="1">02 // ACTIVE INTERESTS</text>
+        <rect x="0" y="0" width="256" height="28" rx="14" fill="#12261e" stroke="#3fb950" stroke-opacity="0.5" stroke-width="1" />
+        <circle cx="16" cy="14" r="4" fill="#3fb950" />
+        <text x="28" y="18.5" class="about-mono-bold" font-size="11.5" fill="#56d364" letter-spacing="1">02 // ACTIVE INTERESTS</text>
 
-        <text x="500" y="19" text-anchor="end" class="about-mono" font-size="11.5" fill="#7687a6">4.0s INTERVAL // AUTO</text>
+        <text x="500" y="19" text-anchor="end" class="about-mono" font-size="11.5" fill="#8b949e">4.0s INTERVAL // AUTO</text>
 
-        <text x="0" y="64" class="about-display" font-size="34" fill="#f4f7ff" letter-spacing="-0.8">
-          Beyond the Terminal<tspan fill="#247bff">.</tspan>
+        <text x="0" y="64" class="about-display" font-size="34" fill="#f0f6fc" letter-spacing="-0.8">
+          Beyond the Terminal<tspan fill="#388bfd">.</tspan>
         </text>
 
         <!-- Three Segment Progress Bars (Each 156px wide, gap 16px -> 156*3 + 32 = 500px) -->
         <g transform="translate(0, 82)">
           <!-- Segment 1 Background + Animated Fill (0s - 4s) -->
-          <rect x="0" y="0" width="156" height="7" rx="3.5" fill="#141f3a" />
+          <rect x="0" y="0" width="156" height="7" rx="3.5" fill="#21262d" />
           <rect x="0" y="0" width="156" height="7" rx="3.5" fill="url(#about-prog-grad)">
             <animate attributeName="width" begin="0s" dur="12s" repeatCount="indefinite"
               keyTimes="0; 0.3333; 1"
@@ -222,7 +222,7 @@
           </rect>
 
           <!-- Segment 2 Background + Animated Fill (4s - 8s) -->
-          <rect x="172" y="0" width="156" height="7" rx="3.5" fill="#141f3a" />
+          <rect x="172" y="0" width="156" height="7" rx="3.5" fill="#21262d" />
           <rect x="172" y="0" width="0" height="7" rx="3.5" fill="url(#about-prog-grad)">
             <animate attributeName="width" begin="0s" dur="12s" repeatCount="indefinite"
               keyTimes="0; 0.3333; 0.6667; 1"
@@ -230,7 +230,7 @@
           </rect>
 
           <!-- Segment 3 Background + Animated Fill (8s - 12s) -->
-          <rect x="344" y="0" width="156" height="7" rx="3.5" fill="#141f3a" />
+          <rect x="344" y="0" width="156" height="7" rx="3.5" fill="#21262d" />
           <rect x="344" y="0" width="0" height="7" rx="3.5" fill="url(#about-prog-grad)">
             <animate attributeName="width" begin="0s" dur="12s" repeatCount="indefinite"
               keyTimes="0; 0.6667; 1"
@@ -242,7 +242,7 @@
 
     <!-- Carousel Slide Viewport (x=652, y=148, w=500, h=330) -->
     <g clip-path="url(#about-slide-clip)">
-      <rect x="652" y="148" width="500" height="330" rx="20" fill="#0b1328" />
+      <rect x="652" y="148" width="500" height="330" rx="20" fill="#161b22" />
 
       <!-- SLIDE 1 (0s - 4s): Building Agentic AI Workflows -->
       <g class="about-slide-1" opacity="1" transform="translate(652, 148)">
@@ -250,44 +250,44 @@
           keyTimes="0; 0.03; 0.303; 0.3333; 1"
           values="1; 1; 1; 0; 0" />
 
-        <rect x="28" y="26" width="168" height="28" rx="8" fill="#112248" stroke="#247bff" stroke-opacity="0.5" stroke-width="1" />
-        <text x="112" y="44" text-anchor="middle" class="about-mono-bold" font-size="11.5" fill="#5ea2ff">SLIDE 01 / 03 // AGENTIC</text>
-        <text x="472" y="44" text-anchor="end" class="about-mono" font-size="12" fill="#ff354f">[ACTIVE FOCUS]</text>
+        <rect x="28" y="26" width="168" height="28" rx="8" fill="#13233a" stroke="#388bfd" stroke-opacity="0.5" stroke-width="1" />
+        <text x="112" y="44" text-anchor="middle" class="about-mono-bold" font-size="11.5" fill="#58a6ff">SLIDE 01 / 03 // AGENTIC</text>
+        <text x="472" y="44" text-anchor="end" class="about-mono" font-size="12" fill="#3fb950">[ACTIVE FOCUS]</text>
 
         <g transform="translate(28, 72)">
-          <rect x="0" y="0" width="74" height="74" rx="18" fill="#101f42" stroke="#247bff" stroke-width="1.4" />
-          <circle cx="24" cy="26" r="6" fill="#247bff" />
-          <circle cx="50" cy="26" r="6" fill="#ff354f" />
-          <circle cx="37" cy="50" r="6" fill="#5ea2ff" />
-          <path d="M30 26h14M27 31l7 14M47 31l-7 14" stroke="#f4f7ff" stroke-width="2" stroke-linecap="round" />
+          <rect x="0" y="0" width="74" height="74" rx="18" fill="#13233a" stroke="#388bfd" stroke-width="1.4" />
+          <circle cx="24" cy="26" r="6" fill="#388bfd" />
+          <circle cx="50" cy="26" r="6" fill="#3fb950" />
+          <circle cx="37" cy="50" r="6" fill="#58a6ff" />
+          <path d="M30 26h14M27 31l7 14M47 31l-7 14" stroke="#f0f6fc" stroke-width="2" stroke-linecap="round" />
         </g>
 
-        <text x="120" y="102" class="about-display" font-size="25" fill="#f4f7ff" letter-spacing="-0.4">
+        <text x="120" y="102" class="about-display" font-size="25" fill="#f0f6fc" letter-spacing="-0.4">
           Building Agentic AI
         </text>
-        <text x="120" y="132" class="about-display" font-size="25" fill="#5ea2ff" letter-spacing="-0.4">
+        <text x="120" y="132" class="about-display" font-size="25" fill="#58a6ff" letter-spacing="-0.4">
           Workflows &amp; Pipelines
         </text>
 
-        <text x="28" y="178" class="about-body" font-size="14.4" fill="#cbd5e1">
+        <text x="28" y="178" class="about-body" font-size="14.4" fill="#c9d1d9">
           Designing autonomous multi-step AI systems that connect LLM
         </text>
-        <text x="28" y="203" class="about-body" font-size="14.4" fill="#cbd5e1">
-          reasoning to real-world execution — from self-hosted <tspan fill="#f4f7ff" font-weight="700">n8n</tspan> lead
+        <text x="28" y="203" class="about-body" font-size="14.4" fill="#c9d1d9">
+          reasoning to real-world execution — from self-hosted <tspan fill="#f0f6fc" font-weight="700">n8n</tspan> lead
         </text>
-        <text x="28" y="228" class="about-body" font-size="14.4" fill="#cbd5e1">
-          pipelines with fallback branches to <tspan fill="#5ea2ff" font-weight="700">FastAPI + Groq</tspan> IDE tools.
+        <text x="28" y="228" class="about-body" font-size="14.4" fill="#c9d1d9">
+          pipelines with fallback branches to <tspan fill="#58a6ff" font-weight="700">FastAPI + Groq</tspan> IDE tools.
         </text>
 
         <g transform="translate(28, 262)">
-          <rect x="0" y="0" width="132" height="32" rx="10" fill="#101d3b" stroke="#247bff" stroke-opacity="0.45" stroke-width="1" />
-          <text x="66" y="20.5" text-anchor="middle" class="about-mono" font-size="12" fill="#5ea2ff">n8n Webhooks</text>
+          <rect x="0" y="0" width="132" height="32" rx="10" fill="#13233a" stroke="#388bfd" stroke-opacity="0.45" stroke-width="1" />
+          <text x="66" y="20.5" text-anchor="middle" class="about-mono" font-size="12" fill="#58a6ff">n8n Webhooks</text>
 
-          <rect x="144" y="0" width="142" height="32" rx="10" fill="#101d3b" stroke="#247bff" stroke-opacity="0.45" stroke-width="1" />
-          <text x="215" y="20.5" text-anchor="middle" class="about-mono" font-size="12" fill="#f4f7ff">Tool-Calling LLMs</text>
+          <rect x="144" y="0" width="142" height="32" rx="10" fill="#13233a" stroke="#388bfd" stroke-opacity="0.45" stroke-width="1" />
+          <text x="215" y="20.5" text-anchor="middle" class="about-mono" font-size="12" fill="#f0f6fc">Tool-Calling LLMs</text>
 
-          <rect x="298" y="0" width="138" height="32" rx="10" fill="#241023" stroke="#ff354f" stroke-opacity="0.45" stroke-width="1" />
-          <text x="367" y="20.5" text-anchor="middle" class="about-mono" font-size="12" fill="#ff6b7f">PromptGen IDE</text>
+          <rect x="298" y="0" width="138" height="32" rx="10" fill="#12261e" stroke="#3fb950" stroke-opacity="0.45" stroke-width="1" />
+          <text x="367" y="20.5" text-anchor="middle" class="about-mono" font-size="12" fill="#56d364">PromptGen IDE</text>
         </g>
       </g>
 
@@ -297,41 +297,41 @@
           keyTimes="0; 0.3332; 0.36; 0.636; 0.6667; 1"
           values="0; 0; 1; 1; 0; 0" />
 
-        <rect x="28" y="26" width="168" height="28" rx="8" fill="#261024" stroke="#ff354f" stroke-opacity="0.5" stroke-width="1" />
-        <text x="112" y="44" text-anchor="middle" class="about-mono-bold" font-size="11.5" fill="#ff6b7f">SLIDE 02 / 03 // VOICE AI</text>
-        <text x="472" y="44" text-anchor="end" class="about-mono" font-size="12" fill="#5ea2ff">[REAL-TIME AUDIO]</text>
+        <rect x="28" y="26" width="186" height="28" rx="8" fill="#12261e" stroke="#3fb950" stroke-opacity="0.5" stroke-width="1" />
+        <text x="121" y="44" text-anchor="middle" class="about-mono-bold" font-size="11.5" fill="#56d364">SLIDE 02 / 03 // VOICE AI</text>
+        <text x="472" y="44" text-anchor="end" class="about-mono" font-size="12" fill="#58a6ff">[REAL-TIME AUDIO]</text>
 
         <g transform="translate(28, 72)">
-          <rect x="0" y="0" width="74" height="74" rx="18" fill="#261024" stroke="#ff354f" stroke-width="1.4" />
-          <path d="M22 37v8M30 27v24M38 20v36M46 29v20M54 35v10" stroke="#ff6b7f" stroke-width="3.2" stroke-linecap="round" />
+          <rect x="0" y="0" width="74" height="74" rx="18" fill="#12261e" stroke="#3fb950" stroke-width="1.4" />
+          <path d="M22 37v8M30 27v24M38 20v36M46 29v20M54 35v10" stroke="#56d364" stroke-width="3.2" stroke-linecap="round" />
         </g>
 
-        <text x="120" y="102" class="about-display" font-size="25" fill="#f4f7ff" letter-spacing="-0.4">
+        <text x="120" y="102" class="about-display" font-size="25" fill="#f0f6fc" letter-spacing="-0.4">
           Voice Assistant
         </text>
-        <text x="120" y="132" class="about-display" font-size="25" fill="#ff6b7f" letter-spacing="-0.4">
+        <text x="120" y="132" class="about-display" font-size="25" fill="#56d364" letter-spacing="-0.4">
           Development (Bilingual)
         </text>
 
-        <text x="28" y="178" class="about-body" font-size="14.4" fill="#cbd5e1">
+        <text x="28" y="178" class="about-body" font-size="14.4" fill="#c9d1d9">
           Architecting low-latency conversational voice agents like
         </text>
-        <text x="28" y="203" class="about-body" font-size="14.4" fill="#cbd5e1">
-          <tspan fill="#f4f7ff" font-weight="700">FridayAI</tspan> &amp; <tspan fill="#f4f7ff" font-weight="700">J.A.R.V.I.S</tspan> — bridging <tspan fill="#ff6b7f" font-weight="700">LiveKit</tspan> and the
+        <text x="28" y="203" class="about-body" font-size="14.4" fill="#c9d1d9">
+          <tspan fill="#f0f6fc" font-weight="700">FridayAI</tspan> &amp; <tspan fill="#f0f6fc" font-weight="700">J.A.R.V.I.S</tspan> — bridging <tspan fill="#56d364" font-weight="700">LiveKit</tspan> and the
         </text>
-        <text x="28" y="228" class="about-body" font-size="14.4" fill="#cbd5e1">
-          <tspan fill="#5ea2ff" font-weight="700">Gemini Realtime API</tspan> with 15 system tools in English &amp; Urdu.
+        <text x="28" y="228" class="about-body" font-size="14.4" fill="#c9d1d9">
+          <tspan fill="#58a6ff" font-weight="700">Gemini Realtime API</tspan> with 15 system tools in English &amp; Urdu.
         </text>
 
         <g transform="translate(28, 262)">
-          <rect x="0" y="0" width="136" height="32" rx="10" fill="#241023" stroke="#ff354f" stroke-opacity="0.45" stroke-width="1" />
-          <text x="68" y="20.5" text-anchor="middle" class="about-mono" font-size="12" fill="#ff6b7f">LiveKit WebRTC</text>
+          <rect x="0" y="0" width="136" height="32" rx="10" fill="#12261e" stroke="#3fb950" stroke-opacity="0.45" stroke-width="1" />
+          <text x="68" y="20.5" text-anchor="middle" class="about-mono" font-size="12" fill="#56d364">LiveKit WebRTC</text>
 
-          <rect x="148" y="0" width="150" height="32" rx="10" fill="#101d3b" stroke="#247bff" stroke-opacity="0.45" stroke-width="1" />
-          <text x="223" y="20.5" text-anchor="middle" class="about-mono" font-size="12" fill="#f4f7ff">15 System Tools</text>
+          <rect x="148" y="0" width="150" height="32" rx="10" fill="#13233a" stroke="#388bfd" stroke-opacity="0.45" stroke-width="1" />
+          <text x="223" y="20.5" text-anchor="middle" class="about-mono" font-size="12" fill="#f0f6fc">15 System Tools</text>
 
-          <rect x="310" y="0" width="126" height="32" rx="10" fill="#101d3b" stroke="#247bff" stroke-opacity="0.45" stroke-width="1" />
-          <text x="373" y="20.5" text-anchor="middle" class="about-mono" font-size="12" fill="#5ea2ff">EN / UR Voice</text>
+          <rect x="310" y="0" width="126" height="32" rx="10" fill="#13233a" stroke="#388bfd" stroke-opacity="0.45" stroke-width="1" />
+          <text x="373" y="20.5" text-anchor="middle" class="about-mono" font-size="12" fill="#58a6ff">EN / UR Voice</text>
         </g>
       </g>
 
@@ -341,43 +341,43 @@
           keyTimes="0; 0.6666; 0.695; 0.97; 1"
           values="0; 0; 1; 1; 0" />
 
-        <rect x="28" y="26" width="178" height="28" rx="8" fill="#112248" stroke="#247bff" stroke-opacity="0.5" stroke-width="1" />
-        <text x="117" y="44" text-anchor="middle" class="about-mono-bold" font-size="11.5" fill="#5ea2ff">SLIDE 03 / 03 // COMMUNITY</text>
-        <text x="472" y="44" text-anchor="end" class="about-mono" font-size="12" fill="#ff6b7f">[DATACRUMBS]</text>
+        <rect x="28" y="26" width="196" height="28" rx="8" fill="#13233a" stroke="#388bfd" stroke-opacity="0.5" stroke-width="1" />
+        <text x="126" y="44" text-anchor="middle" class="about-mono-bold" font-size="11.5" fill="#58a6ff">SLIDE 03 / 03 // COMMUNITY</text>
+        <text x="472" y="44" text-anchor="end" class="about-mono" font-size="12" fill="#56d364">[DATACRUMBS]</text>
 
         <g transform="translate(28, 72)">
-          <rect x="0" y="0" width="74" height="74" rx="18" fill="#101f42" stroke="#247bff" stroke-width="1.4" />
-          <rect x="18" y="42" width="8" height="16" rx="2" fill="#247bff" />
-          <rect x="32" y="30" width="8" height="28" rx="2" fill="#5ea2ff" />
-          <rect x="46" y="18" width="8" height="40" rx="2" fill="#ff354f" />
+          <rect x="0" y="0" width="74" height="74" rx="18" fill="#13233a" stroke="#388bfd" stroke-width="1.4" />
+          <rect x="18" y="42" width="8" height="16" rx="2" fill="#388bfd" />
+          <rect x="32" y="30" width="8" height="28" rx="2" fill="#58a6ff" />
+          <rect x="46" y="18" width="8" height="40" rx="2" fill="#3fb950" />
         </g>
 
-        <text x="120" y="102" class="about-display" font-size="25" fill="#f4f7ff" letter-spacing="-0.4">
+        <text x="120" y="102" class="about-display" font-size="25" fill="#f0f6fc" letter-spacing="-0.4">
           Promoting Data Literacy
         </text>
-        <text x="120" y="132" class="about-display" font-size="25" fill="#5ea2ff" letter-spacing="-0.4">
+        <text x="120" y="132" class="about-display" font-size="25" fill="#58a6ff" letter-spacing="-0.4">
           &amp; Analytics Advocacy
         </text>
 
-        <text x="28" y="178" class="about-body" font-size="14.4" fill="#cbd5e1">
-          Representing <tspan fill="#f4f7ff" font-weight="700">DataCrumbs</tspan> as Campus Ambassador while
+        <text x="28" y="178" class="about-body" font-size="14.4" fill="#c9d1d9">
+          Representing <tspan fill="#f0f6fc" font-weight="700">DataCrumbs</tspan> as Campus Ambassador while
         </text>
-        <text x="28" y="203" class="about-body" font-size="14.4" fill="#cbd5e1">
-          pursuing a <tspan fill="#5ea2ff" font-weight="700">BS in Computer Science</tspan> at Superior University —
+        <text x="28" y="203" class="about-body" font-size="14.4" fill="#c9d1d9">
+          pursuing a <tspan fill="#58a6ff" font-weight="700">BS in Computer Science</tspan> at Superior University —
         </text>
-        <text x="28" y="228" class="about-body" font-size="14.4" fill="#cbd5e1">
+        <text x="28" y="228" class="about-body" font-size="14.4" fill="#c9d1d9">
           helping peers master SQL, data analytics, and practical AI literacy.
         </text>
 
         <g transform="translate(28, 262)">
-          <rect x="0" y="0" width="148" height="32" rx="10" fill="#101d3b" stroke="#247bff" stroke-opacity="0.45" stroke-width="1" />
-          <text x="74" y="20.5" text-anchor="middle" class="about-mono" font-size="12" fill="#5ea2ff">Campus Ambassador</text>
+          <rect x="0" y="0" width="148" height="32" rx="10" fill="#13233a" stroke="#388bfd" stroke-opacity="0.45" stroke-width="1" />
+          <text x="74" y="20.5" text-anchor="middle" class="about-mono" font-size="12" fill="#58a6ff">Campus Ambassador</text>
 
-          <rect x="160" y="0" width="136" height="32" rx="10" fill="#241023" stroke="#ff354f" stroke-opacity="0.45" stroke-width="1" />
-          <text x="228" y="20.5" text-anchor="middle" class="about-mono" font-size="12" fill="#ff6b7f">DataCrumbs PK</text>
+          <rect x="160" y="0" width="136" height="32" rx="10" fill="#12261e" stroke="#3fb950" stroke-opacity="0.45" stroke-width="1" />
+          <text x="228" y="20.5" text-anchor="middle" class="about-mono" font-size="12" fill="#56d364">DataCrumbs PK</text>
 
-          <rect x="308" y="0" width="128" height="32" rx="10" fill="#101d3b" stroke="#247bff" stroke-opacity="0.45" stroke-width="1" />
-          <text x="372" y="20.5" text-anchor="middle" class="about-mono" font-size="12" fill="#f4f7ff">SQL &amp; Analytics</text>
+          <rect x="308" y="0" width="128" height="32" rx="10" fill="#13233a" stroke="#388bfd" stroke-opacity="0.45" stroke-width="1" />
+          <text x="372" y="20.5" text-anchor="middle" class="about-mono" font-size="12" fill="#f0f6fc">SQL &amp; Analytics</text>
         </g>
       </g>
     </g>

@@ -66,40 +66,40 @@
     </clipPath>
 
     <pattern id="conn-dot-pattern" x="0" y="0" width="22" height="22" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.15" fill="#247bff" fill-opacity="0.15" />
+      <circle cx="2" cy="2" r="1.15" fill="#388bfd" fill-opacity="0.15" />
     </pattern>
 
     <linearGradient id="conn-bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#070b16" />
-      <stop offset="50%" stop-color="#0a1226" />
-      <stop offset="100%" stop-color="#070b16" />
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="50%" stop-color="#131922" />
+      <stop offset="100%" stop-color="#0d1117" />
     </linearGradient>
 
     <linearGradient id="conn-border-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#247bff" stop-opacity="0.85" />
-      <stop offset="45%" stop-color="#247bff" stop-opacity="0.24" />
-      <stop offset="70%" stop-color="#ff354f" stop-opacity="0.28" />
-      <stop offset="100%" stop-color="#ff354f" stop-opacity="0.85" />
+      <stop offset="0%" stop-color="#388bfd" stop-opacity="0.85" />
+      <stop offset="45%" stop-color="#388bfd" stop-opacity="0.24" />
+      <stop offset="70%" stop-color="#3fb950" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#3fb950" stop-opacity="0.85" />
     </linearGradient>
 
     <linearGradient id="conn-card-border-blue" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#247bff" stop-opacity="0.7" />
-      <stop offset="100%" stop-color="#5ea2ff" stop-opacity="0.25" />
+      <stop offset="0%" stop-color="#388bfd" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0.25" />
     </linearGradient>
 
     <linearGradient id="conn-card-border-crimson" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#ff354f" stop-opacity="0.7" />
-      <stop offset="100%" stop-color="#247bff" stop-opacity="0.3" />
+      <stop offset="0%" stop-color="#3fb950" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#388bfd" stop-opacity="0.3" />
     </linearGradient>
 
     <radialGradient id="conn-blue-glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#247bff" stop-opacity="0.30" />
-      <stop offset="100%" stop-color="#247bff" stop-opacity="0" />
+      <stop offset="0%" stop-color="#388bfd" stop-opacity="0.30" />
+      <stop offset="100%" stop-color="#388bfd" stop-opacity="0" />
     </radialGradient>
 
     <radialGradient id="conn-crimson-glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#ff354f" stop-opacity="0.26" />
-      <stop offset="100%" stop-color="#ff354f" stop-opacity="0" />
+      <stop offset="0%" stop-color="#3fb950" stop-opacity="0.26" />
+      <stop offset="100%" stop-color="#3fb950" stop-opacity="0" />
     </radialGradient>
   </defs>
 
@@ -113,30 +113,30 @@
 
     <!-- LEFT SIDE: HEADER + EXACT right_pointing.png CHARACTER -->
     <g transform="translate(48, 38)">
-      <rect x="0" y="0" width="214" height="28" rx="14" fill="#0d1730" stroke="#247bff" stroke-opacity="0.5" stroke-width="1" />
-      <circle cx="16" cy="14" r="4" fill="#ff354f">
+      <rect x="0" y="0" width="214" height="28" rx="14" fill="#161b22" stroke="#388bfd" stroke-opacity="0.5" stroke-width="1" />
+      <circle cx="16" cy="14" r="4" fill="#3fb950">
         <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" begin="0s" repeatCount="indefinite" />
       </circle>
-      <text x="28" y="18.5" class="conn-mono-bold" font-size="11.5" fill="#5ea2ff" letter-spacing="0.8">05 // LET'S CONNECT</text>
+      <text x="28" y="18.5" class="conn-mono-bold" font-size="11.5" fill="#58a6ff" letter-spacing="0.8">05 // LET'S CONNECT</text>
 
-      <text x="0" y="64" class="conn-display" font-size="38" fill="#f4f7ff" letter-spacing="-1">
+      <text x="0" y="64" class="conn-display" font-size="38" fill="#f0f6fc" letter-spacing="-1">
         Ship Production AI
       </text>
-      <text x="0" y="102" class="conn-display" font-size="38" fill="#5ea2ff" letter-spacing="-1">
-        Together<tspan fill="#ff354f">.</tspan>
+      <text x="0" y="102" class="conn-display" font-size="38" fill="#58a6ff" letter-spacing="-1">
+        Together<tspan fill="#3fb950">.</tspan>
       </text>
-      <text x="2" y="128" class="conn-body" font-size="14.5" fill="#94a3b8">
+      <text x="2" y="128" class="conn-body" font-size="14.5" fill="#8b949e">
         Open to AI Engineer roles, RAG architecture consulting &amp; collaborations.
       </text>
     </g>
 
-    <!-- Subtle trajectory arcs radiating from pointing fingertip (x=408, y=333) to the 4 cards -->
-    <g opacity="0.65">
-      <path d="M 408 333 Q 482 200 556 94" fill="none" stroke="#247bff" stroke-width="1.3" stroke-dasharray="5 5" />
-      <path d="M 408 333 Q 484 265 556 206" fill="none" stroke="#5ea2ff" stroke-width="1.3" stroke-dasharray="5 5" />
-      <path d="M 408 333 Q 484 325 556 318" fill="none" stroke="#ff354f" stroke-width="1.3" stroke-dasharray="5 5" />
-      <path d="M 408 333 Q 482 390 556 430" fill="none" stroke="#ff6b7f" stroke-width="1.3" stroke-dasharray="5 5" />
-      <circle cx="408" cy="333" r="5" fill="#ff354f">
+    <!-- Subtle trajectory arcs radiating from pointing fingertip (x=487, y=333) to the 4 cards -->
+    <g opacity="0.72">
+      <path d="M 487 333 Q 521 200 556 94" fill="none" stroke="#388bfd" stroke-width="1.3" stroke-dasharray="5 5" />
+      <path d="M 487 333 Q 522 265 556 206" fill="none" stroke="#58a6ff" stroke-width="1.3" stroke-dasharray="5 5" />
+      <path d="M 487 333 Q 522 325 556 318" fill="none" stroke="#3fb950" stroke-width="1.3" stroke-dasharray="5 5" />
+      <path d="M 487 333 Q 521 386 556 430" fill="none" stroke="#56d364" stroke-width="1.3" stroke-dasharray="5 5" />
+      <circle cx="487" cy="333" r="5" fill="#3fb950">
         <animate attributeName="r" values="4;8;4" dur="2s" begin="0s" repeatCount="indefinite" />
         <animate attributeName="opacity" values="0.95;0.3;0.95" dur="2s" begin="0s" repeatCount="indefinite" />
       </circle>
@@ -150,22 +150,22 @@
     <!-- Card 1: Portfolio -->
     <g transform="translate(564, 48)">
       <g class="conn-c1">
-        <rect x="0" y="0" width="584" height="92" rx="18" fill="#0b1328" stroke="url(#conn-card-border-blue)" stroke-width="1.4" />
-        <rect x="0" y="20" width="4" height="52" rx="2" fill="#247bff" />
-        <rect x="22" y="20" width="52" height="52" rx="14" fill="#102046" stroke="#247bff" stroke-opacity="0.55" stroke-width="1.2" />
+        <rect x="0" y="0" width="584" height="92" rx="18" fill="#161b22" stroke="url(#conn-card-border-blue)" stroke-width="1.4" />
+        <rect x="0" y="20" width="4" height="52" rx="2" fill="#388bfd" />
+        <rect x="22" y="20" width="52" height="52" rx="14" fill="#13233a" stroke="#388bfd" stroke-opacity="0.55" stroke-width="1.2" />
         <g transform="translate(36, 34) scale(1.0)">
-          <path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm6.93 6h-2.95a15.65 15.65 0 0 0-1.38-3.56A8.03 8.03 0 0 1 18.93 8zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14C4.1 13.36 4 12.69 4 12s.1-1.36.26-2h3.38c-.08.66-.14 1.32-.14 2 0 .68.06 1.34.14 2H4.26zm.81 2h2.95c.32 1.25.78 2.45 1.38 3.56A7.987 7.987 0 0 1 5.07 16zm2.95-8H5.07a7.987 7.987 0 0 1 4.33-3.56A15.65 15.65 0 0 0 8.02 8zM12 19.96c-.83-1.2-1.48-2.53-1.91-3.96h3.82c-.43 1.43-1.08 2.76-1.91 3.96zM14.34 14H9.66c-.09-.66-.16-1.32-.16-2 0-.68.07-1.35.16-2h4.68c.09.65.16 1.32.16 2 0 .68-.07 1.34-.16 2zm.26 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56zM16.36 14c.08-.66.14-1.32.14-2 0-.68-.06-1.34-.14-2h3.38c.16.64.26 1.31.26 2s-.1 1.36-.26 2h-3.38z" fill="#5ea2ff" />
+          <path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm6.93 6h-2.95a15.65 15.65 0 0 0-1.38-3.56A8.03 8.03 0 0 1 18.93 8zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14C4.1 13.36 4 12.69 4 12s.1-1.36.26-2h3.38c-.08.66-.14 1.32-.14 2 0 .68.06 1.34.14 2H4.26zm.81 2h2.95c.32 1.25.78 2.45 1.38 3.56A7.987 7.987 0 0 1 5.07 16zm2.95-8H5.07a7.987 7.987 0 0 1 4.33-3.56A15.65 15.65 0 0 0 8.02 8zM12 19.96c-.83-1.2-1.48-2.53-1.91-3.96h3.82c-.43 1.43-1.08 2.76-1.91 3.96zM14.34 14H9.66c-.09-.66-.16-1.32-.16-2 0-.68.07-1.35.16-2h4.68c.09.65.16 1.32.16 2 0 .68-.07 1.34-.16 2zm.26 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56zM16.36 14c.08-.66.14-1.32.14-2 0-.68-.06-1.34-.14-2h3.38c.16.64.26 1.31.26 2s-.1 1.36-.26 2h-3.38z" fill="#58a6ff" />
         </g>
-        <text x="92" y="37" class="conn-mono-bold" font-size="11" fill="#5ea2ff" letter-spacing="1">PORTFOLIO // OFFICIAL WEBSITE</text>
-        <text x="92" y="65" class="conn-display" font-size="22" fill="#f4f7ff" letter-spacing="-0.3">abdulrehman.website</text>
-        <rect x="512" y="22" width="48" height="48" rx="14" fill="#102046" stroke="#247bff" stroke-opacity="0.5" stroke-width="1" />
+        <text x="92" y="37" class="conn-mono-bold" font-size="11" fill="#58a6ff" letter-spacing="1">PORTFOLIO // OFFICIAL WEBSITE</text>
+        <text x="92" y="65" class="conn-display" font-size="22" fill="#f0f6fc" letter-spacing="-0.3">abdulrehman.website</text>
+        <rect x="512" y="22" width="48" height="48" rx="14" fill="#13233a" stroke="#388bfd" stroke-opacity="0.5" stroke-width="1" />
         <g transform="translate(0, 0)">
           <animateTransform attributeName="transform" type="translate" begin="0s" dur="2.4s" repeatCount="indefinite"
             keyTimes="0; 0.35; 0.7; 1"
             values="0 0; 7 0; 0 0; 0 0"
             calcMode="spline"
             keySplines="0.42 0 0.58 1; 0.42 0 0.58 1; 0 0 1 1" />
-          <path d="M 527 46 H 543 M 537 40 L 543 46 L 537 52" fill="none" stroke="#f4f7ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M 527 46 H 543 M 537 40 L 543 46 L 537 52" fill="none" stroke="#f0f6fc" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
         </g>
       </g>
     </g>
@@ -173,22 +173,22 @@
     <!-- Card 2: LinkedIn -->
     <g transform="translate(564, 160)">
       <g class="conn-c2">
-        <rect x="0" y="0" width="584" height="92" rx="18" fill="#0b1328" stroke="url(#conn-card-border-blue)" stroke-width="1.4" />
-        <rect x="0" y="20" width="4" height="52" rx="2" fill="#5ea2ff" />
-        <rect x="22" y="20" width="52" height="52" rx="14" fill="#102046" stroke="#5ea2ff" stroke-opacity="0.55" stroke-width="1.2" />
+        <rect x="0" y="0" width="584" height="92" rx="18" fill="#161b22" stroke="url(#conn-card-border-blue)" stroke-width="1.4" />
+        <rect x="0" y="20" width="4" height="52" rx="2" fill="#58a6ff" />
+        <rect x="22" y="20" width="52" height="52" rx="14" fill="#13233a" stroke="#58a6ff" stroke-opacity="0.55" stroke-width="1.2" />
         <g transform="translate(36, 34) scale(1.0)">
-          <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" fill="#247bff" />
+          <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" fill="#388bfd" />
         </g>
-        <text x="92" y="37" class="conn-mono-bold" font-size="11" fill="#5ea2ff" letter-spacing="1">LINKEDIN // PROFESSIONAL NETWORK</text>
-        <text x="92" y="65" class="conn-display" font-size="19.5" fill="#f4f7ff" letter-spacing="-0.3">in/muhammad-abdul-rehman-69b23b380</text>
-        <rect x="512" y="22" width="48" height="48" rx="14" fill="#102046" stroke="#5ea2ff" stroke-opacity="0.5" stroke-width="1" />
+        <text x="92" y="37" class="conn-mono-bold" font-size="11" fill="#58a6ff" letter-spacing="1">LINKEDIN // PROFESSIONAL NETWORK</text>
+        <text x="92" y="65" class="conn-display" font-size="19.5" fill="#f0f6fc" letter-spacing="-0.3">in/muhammad-abdul-rehman-69b23b380</text>
+        <rect x="512" y="22" width="48" height="48" rx="14" fill="#13233a" stroke="#58a6ff" stroke-opacity="0.5" stroke-width="1" />
         <g transform="translate(0, 0)">
           <animateTransform attributeName="transform" type="translate" begin="0s" dur="2.4s" repeatCount="indefinite"
             keyTimes="0; 0.15; 0.50; 0.85; 1"
             values="0 0; 0 0; 7 0; 0 0; 0 0"
             calcMode="spline"
             keySplines="0 0 1 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0 0 1 1" />
-          <path d="M 527 46 H 543 M 537 40 L 543 46 L 537 52" fill="none" stroke="#5ea2ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M 527 46 H 543 M 537 40 L 543 46 L 537 52" fill="none" stroke="#58a6ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
         </g>
       </g>
     </g>
@@ -196,22 +196,22 @@
     <!-- Card 3: GitHub -->
     <g transform="translate(564, 272)">
       <g class="conn-c3">
-        <rect x="0" y="0" width="584" height="92" rx="18" fill="#0b1328" stroke="url(#conn-card-border-crimson)" stroke-width="1.4" />
-        <rect x="0" y="20" width="4" height="52" rx="2" fill="#ff354f" />
-        <rect x="22" y="20" width="52" height="52" rx="14" fill="#19162e" stroke="#ff354f" stroke-opacity="0.55" stroke-width="1.2" />
+        <rect x="0" y="0" width="584" height="92" rx="18" fill="#161b22" stroke="url(#conn-card-border-crimson)" stroke-width="1.4" />
+        <rect x="0" y="20" width="4" height="52" rx="2" fill="#3fb950" />
+        <rect x="22" y="20" width="52" height="52" rx="14" fill="#12261e" stroke="#3fb950" stroke-opacity="0.55" stroke-width="1.2" />
         <g transform="translate(36, 34) scale(1.0)">
-          <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="#f4f7ff" />
+          <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="#f0f6fc" />
         </g>
-        <text x="92" y="37" class="conn-mono-bold" font-size="11" fill="#ff6b7f" letter-spacing="1">GITHUB // OPEN SOURCE &amp; REPOSITORIES</text>
-        <text x="92" y="65" class="conn-display" font-size="22" fill="#f4f7ff" letter-spacing="-0.3">github.com/abdulrehman1610</text>
-        <rect x="512" y="22" width="48" height="48" rx="14" fill="#231226" stroke="#ff354f" stroke-opacity="0.5" stroke-width="1" />
+        <text x="92" y="37" class="conn-mono-bold" font-size="11" fill="#56d364" letter-spacing="1">GITHUB // OPEN SOURCE &amp; REPOSITORIES</text>
+        <text x="92" y="65" class="conn-display" font-size="22" fill="#f0f6fc" letter-spacing="-0.3">github.com/abdulrehman1610</text>
+        <rect x="512" y="22" width="48" height="48" rx="14" fill="#12261e" stroke="#3fb950" stroke-opacity="0.5" stroke-width="1" />
         <g transform="translate(0, 0)">
           <animateTransform attributeName="transform" type="translate" begin="0s" dur="2.4s" repeatCount="indefinite"
             keyTimes="0; 0.30; 0.65; 0.95; 1"
             values="0 0; 0 0; 7 0; 0 0; 0 0"
             calcMode="spline"
             keySplines="0 0 1 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0 0 1 1" />
-          <path d="M 527 46 H 543 M 537 40 L 543 46 L 537 52" fill="none" stroke="#ff6b7f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M 527 46 H 543 M 537 40 L 543 46 L 537 52" fill="none" stroke="#56d364" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
         </g>
       </g>
     </g>
@@ -219,22 +219,22 @@
     <!-- Card 4: Instagram -->
     <g transform="translate(564, 384)">
       <g class="conn-c4">
-        <rect x="0" y="0" width="584" height="92" rx="18" fill="#0b1328" stroke="url(#conn-card-border-crimson)" stroke-width="1.4" />
-        <rect x="0" y="20" width="4" height="52" rx="2" fill="#ff6b7f" />
-        <rect x="22" y="20" width="52" height="52" rx="14" fill="#261024" stroke="#ff6b7f" stroke-opacity="0.55" stroke-width="1.2" />
+        <rect x="0" y="0" width="584" height="92" rx="18" fill="#161b22" stroke="url(#conn-card-border-crimson)" stroke-width="1.4" />
+        <rect x="0" y="20" width="4" height="52" rx="2" fill="#56d364" />
+        <rect x="22" y="20" width="52" height="52" rx="14" fill="#12261e" stroke="#56d364" stroke-opacity="0.55" stroke-width="1.2" />
         <g transform="translate(36, 34) scale(1.0)">
-          <path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077" fill="#ff354f" />
+          <path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077" fill="#3fb950" />
         </g>
-        <text x="92" y="37" class="conn-mono-bold" font-size="11" fill="#ff6b7f" letter-spacing="1">INSTAGRAM // SOCIAL &amp; COMMUNITY</text>
-        <text x="92" y="65" class="conn-display" font-size="22" fill="#f4f7ff" letter-spacing="-0.3">instagram.com/abdul._.r3hman110</text>
-        <rect x="512" y="22" width="48" height="48" rx="14" fill="#261024" stroke="#ff6b7f" stroke-opacity="0.5" stroke-width="1" />
+        <text x="92" y="37" class="conn-mono-bold" font-size="11" fill="#56d364" letter-spacing="1">INSTAGRAM // SOCIAL &amp; COMMUNITY</text>
+        <text x="92" y="65" class="conn-display" font-size="22" fill="#f0f6fc" letter-spacing="-0.3">instagram.com/abdul._.r3hman110</text>
+        <rect x="512" y="22" width="48" height="48" rx="14" fill="#12261e" stroke="#56d364" stroke-opacity="0.5" stroke-width="1" />
         <g transform="translate(0, 0)">
           <animateTransform attributeName="transform" type="translate" begin="0s" dur="2.4s" repeatCount="indefinite"
             keyTimes="0; 0.45; 0.80; 1"
             values="0 0; 0 0; 7 0; 0 0"
             calcMode="spline"
             keySplines="0 0 1 1; 0.42 0 0.58 1; 0.42 0 0.58 1" />
-          <path d="M 527 46 H 543 M 537 40 L 543 46 L 537 52" fill="none" stroke="#f4f7ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M 527 46 H 543 M 537 40 L 543 46 L 537 52" fill="none" stroke="#f0f6fc" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
         </g>
       </g>
     </g>
